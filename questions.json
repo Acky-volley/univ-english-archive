@@ -1,5 +1,56 @@
 [
     {
+        "id":  "uv-1798644731375",
+        "title":  "1999年 福井大学 前期 文理共通 第3問｜人間の自由意志・本能の欠如と「殺し」の選択",
+        "university":  "福井大学",
+        "year":  "1999",
+        "category":  "英文解釈・和訳",
+        "difficulty":  4,
+        "tags":  [
+                     "福井大学",
+                     "1999",
+                     "前期",
+                     "文理共通",
+                     "第3問",
+                     "哲学・倫理",
+                     "内容説明",
+                     "下線部和訳"
+                 ],
+        "rules":  [
+                      "R7",
+                      "R16",
+                      "R21",
+                      "R62",
+                      "R66",
+                      "R68",
+                      "R72",
+                      "R75",
+                      "R81",
+                      "A14"
+                  ],
+        "problem":  "[Ⅲ]　次の英文を読んで，下の問に日本語で答えなさい。*印のついている語に関しては，本文の後にまとめて注があります。（本文全文は上部の「原本 (3P)」ビューアをご参照ください）\n\n出典：From M. Scott Peck, *People of the Lie* (1988)\n\n**注**\n`corpse` 死骸 ／ `chipmunk` シマリス ／ `manifestation` 現われ ／ `abhor` 嫌う ／ `stereotypic` 典型的な ／ `mutability` 変わりやすいこと ／ `celibacy` 独身 ／ `martyrdom` 殉教 ／ `theologian` 神学者 ／ `concomitant` 付随するもの ／ `out of whack` 正常でない，調子が狂った ／ `paradoxical` 逆説的な ／ `ethical` 倫理的な ／ `hack` たたき切る ／ `thereof` それの，それらの\n\n**問**\n\n- **1**　下線部 (a) の内容を具体的に説明しなさい。\n- **2**　下線部 (b) の後半で筆者は人間の2つの本能について言っていますが，それは何と何ですか。\n- **3**　下線部 (c) において，動物と人間の殺しがどのように違うと述べられていますか。\n- **4**　下線部 (d) を和訳しなさい。",
+        "answerList":  "- **問 1**：人間の行動は本能的ではなく極めて多様であり、戦争や攻撃に積極的な好戦的（タカ派）な人もいれば、平和を愛し殺生や暴力を嫌う温厚（ハト派）な人もいるということ。\n- **問 2**：生殖本能（性欲・種族保存の本能）と生存本能（自己保存の本能）。\n- **問 3**：多くの動物が自分の縄張りを守るために殺すことがあるのに対し、人間だけは、一度も見たことのない遠く離れた土地にある自分の「権益（利害）」を守るために、同種（同じ人間）の大量殺戮を指揮することさえあるという違い。\n- **問 4**：ある人は殺生に対する間接的な責任でさえ避けるために、倫理的な選択として菜食主義者になるかもしれないが、それでも生き残るためには、生きている植物を根元からたたき切り、その死骸をオーブンで焼く責任を依然として負わなければならない。",
+        "explanations":  "#### 問1　［下線部内容説明］\n**答え**：人間の行動は本能的ではなく極めて多様であり、戦争や攻撃に積極的な好戦的（タカ派）な人もいれば、平和を愛し殺生や暴力を嫌う温厚（ハト派）な人もいるということ。\n**主ルール**：解法 R62｜説明問題の解法\n**根拠**：第1段落 `One manifestation of the noninstinctual nature of human beings is the extraordinary variability of their behaviour.` ／ 下線部(a) `Some are hawks and some are doves.` ／ 直後 `some love to hunt and others abhor hunting, while still others are indifferent on the matter.`\n**解き方**：下線部(a)の `hawks`（タカ派）と `doves`（ハト派）は文字通りの鳥ではなく、好戦的・攻撃的な人と平和主義的・温厚な人を表す比喩です。直前の文で「人間の非本能的な性質の現われは、行動の驚くべき多様性である」と述べられ、直後でも狩猟に対する態度の多様性が具体化されているため、「行動が本能的でなく多様であり、好戦的な人もいれば平和的・非暴力的な人もいる」という具体内容へ噛み砕いて説明します。\n**＋αのアドバイス**：A14｜比喩表現（`hawks`＝タカ派・好戦派、`doves`＝ハト派・平和派）は文字通り訳さず、文脈上の意味に置き換えて説明します。\n\n#### 問2　［内容説明（2つの本能の特定）］\n**答え**：生殖本能（性欲・種族保存の本能）と生存本能（自己保存の本能）。\n**主ルール**：構文 R81｜「接続詞as」の識別をマスターする\n**根拠**：下線部(b) `We may even reject the few instincts we have, as do those who rationally choose celibacy or submit themselves to death by martyrdom.`（注：`celibacy` 独身、`martyrdom` 殉教）\n**解き方**：後半の `as do those who ~` に代動詞 `do` があることから、この `as` は様態「〜がそうするのと同じように」と確定します。`do` は前半の `reject the few instincts we have`（わずかに持つ本能を拒絶する）を受けているため、後ろの2つの具体例から「何を拒絶しているか」を逆算します。①`rationally choose celibacy`（理性的に独身・禁欲を選ぶ）が拒絶するのは「生殖本能（性欲・種族保存の本能）」、②`submit themselves to death by martyrdom`（殉教によって死に身をゆだねる）が拒絶するのは「生存本能（自己保存の本能）」と特定できます。\n\n#### 問3　［内容説明（動物と人間の対比）］\n**答え**：多くの動物が自分の縄張りを守るために殺すことがあるのに対し、人間だけは、一度も見たことのない遠く離れた土地にある自分の「権益（利害）」を守るために、同種（同じ人間）の大量殺戮を指揮することさえあるという違い。\n**主ルール**：読解 R21｜「一般論」と「主張」を把握する\n**根拠**：下線部(c) `Many animals may kill to protect their territory. But only a human could direct mass killing of his own species so as to protect his \u0027interests\u0027 in a far distant land he has never set eyes upon.`\n**解き方**：`Many animals may ~. But only a human could ...` は `may ~, But ...` の譲歩逆接で、動物と人間の殺しの決定的な違いを際立たせています。「動物は〜であるのに対し、人間だけは…であるという違い」の型に、動物の目的（自分の縄張りを守るため）と人間の行為（同種の大量殺戮を指揮する）・目的（一度も目にしたことがない遠く離れた土地にある自分の「権益」を守るため）を漏れなく当てはめます。なお `\u0027interests\u0027` のクオーテーションマーク（R7）は「興味」ではなく政治・経済的な「いわゆる『利害・権益』」を表す皮肉・特殊用法です。\n\n#### 問4　［下線部和訳］\n**答え**：ある人は殺生に対する間接的な責任でさえ避けるために、倫理的な選択として菜食主義者になるかもしれないが、それでも生き残るためには、生きている植物を根元からたたき切り、その死骸をオーブンで焼く責任を依然として負わなければならない。\n**主ルール**：読解 R21｜「一般論」と「主張」を把握する\n**根拠**：下線部(d) `A person may become a vegetarian as an ethical choice in order to refrain from even the indirect responsibility for killing, yet to survive, he or she must still bear the responsibility for hacking living plants off at the roots and roasting the corpses thereof in ovens.`\n**解き方**：直前文の `paradoxical`（逆説的）を受け、`may ~, yet ...`（〜するかもしれないが、それでもなお…）の譲歩逆接で「菜食主義の逆説」を描く1文です。前半の `refrain from ~` は「〜を避ける・控える」、後半の `for` の後ろは動名詞 `hacking ...` と `roasting ...` が `and` で並列（R66）されています。語注の `hack`（たたき切る）・`corpse`（死骸）・`thereof`（それらの＝生きている植物の）を正確に反映して自然な日本語に整えます。\n**構造を取る**：A person (S) may become (V) a vegetarian (C) (as an ethical choice) (in order to refrain from even the indirect responsibility [for 〈killing〉]), yet (to survive), he or she (S) must (still) bear (V) the responsibility (O) [for 〈hacking living plants off (at the roots)〉 and 〈roasting the corpses [thereof] (in ovens)〉].",
+        "structureGuide":  "- **3-1. 本文要旨・段落ごとの全訳**\n\n**第1段落（動物の殺しと人間の殺しの違い）**\nA1 すべての動物は殺生を行うが、それは必ずしも食料や自己防衛のためだけとは限らない。\nA2 例えば、私たちの家で十分餌を与えられている2匹の猫は、狩りの楽しみのために殺したシマリスの粉々になった死骸を家の中に持ち込んで、いつも私たちをぞっとさせる。\nA3 しかし、人間の殺しには何か独特な点がある。\nA4 人間の殺しは本能的なものではない。\nA5 人間の非本能的な性質の1つの現われは、その行動の驚くべき多様性である。\nA6 タカ派の人もいればハト派の人もいる。\nA7 殺しの一形態について言えば、狩猟を大好きな人もいれば狩猟を嫌う人もおり、さらにその問題に無関心な人もいる。\nA8 猫の場合はそうではない。\nA9 機会さえ与えられれば、どの猫もシマリスを狩るだろう。\n\n**第2段落（本能の欠如と自由意志）**\nB1 本能——すなわち精緻で、あらかじめ定められた、典型的な行動パターン——がほとんど完全に欠如していることが、人間性の最も重要な側面である。\nB2 私たちの性質と行動の驚くべき多様性と変わりやすさをもたらしているのは、まさに私たちの本能の欠如である。\nB3 人間において種全体に共通する本能に取って代わっているのは、学習された個人の選択である。\nB4 私たち一人ひとりは、自分がどのように行動するかを究極的には自由に選ぶことができる。\nB5 私たちは、教えられてきたことや自分の社会で普通とされていることさえ拒絶する自由を持っている。\nB6 理性的に独身を選んだり、殉教によって死に身をゆだねたりする人々がそうであるように、私たちは自分たちがわずかに持っている本能さえ拒絶することもあるのである。\nB7 自由意志こそが人間の究極の現実なのである。\n\n**第3段落（自由意志に付随する悪と人間の大量殺戮）**\nC1 実に多くの神学者たちが述べてきたことを思い出そう。悪とは自由意志に避けがたく付随するものであり、人間特有の選択の力に対して私たちが払う代償なのである。\nC2 選ぶ力は私たち自身のものなのだから、私たちは賢明に選ぶことも愚かに選ぶことも、善く選ぶことも悪く選ぶことも、悪を選ぶことも善を選ぶことも自由である。\nC3 私たちはこの途方もない——ほとんど信じがたいほどの——自由を持っているのだから、私たちがそれを極めて頻繁に悪用し、人間の行動が「下等」動物の行動と比べて極めて頻繁に調子が狂っているように見えるのも不思議ではない。\nC4 多くの動物は自分の縄張りを守るために殺すことがあるかもしれない。\nC5 しかし、自分が一度も目にしたことのない遠く離れた土地にある自分の「権益」を守るために、同種の大量殺戮を指揮し得るのは人間だけなのである。\n\n**第4段落（選択としての殺しと倫理的逆説）**\nD1 したがって、私たち人間の殺しは選択の問題である。\nD2 生き残るために、私たちは殺さずにはいられない。\nD3 しかし、どのように、いつ、どこで、何を殺すかは選ぶことができる。\nD4 そのような選択に伴う道徳的な複雑さは途方もなく、しばしば極めて逆説的である。\nD5 ある人は殺生に対する間接的な責任でさえ避けるために、倫理的な選択として菜食主義者になるかもしれないが、それでも生き残るためには、生きている植物を根元からたたき切り、その死骸をオーブンで焼く責任を依然として負わなければならないのである。\n\n- **3-2. 重要文の構造確認**\n\nA1 All animals (S) kill (V), and not necessarily (just for food or self-defence). ※`not necessarily` は部分否定。\nA6 Some (S) are (V) hawks (C) and some (S) are (V) doves (C). ※比喩表現（問1）。\nA9 All cats (S) will hunt (V) chipmunks (O), (given the opportunity). ※`given ~` は条件の分詞構文（R72）。\nB2 It is our lack of instincts that is (V) responsible (C) (for the extraordinary variability and mutability [of our nature and our behaviour]). ※強調構文（R75）＋因果 `be responsible for`（R16）。\nB3 〈What (S\u0027) replaces (V\u0027) species-wide instincts (O\u0027) (in human beings)〉 (S) is (V) learned individual choice (C).\nB6 We (S) may (even) reject (V) the few instincts (O) [we (S\u0027) have (V\u0027) (O欠け)], (as do (V\u0027) those (S\u0027) [who (S\u0027) (rationally) choose (V\u0027) celibacy (O\u0027) or submit (V\u0027) themselves (O\u0027) (to death [by martyrdom])]). ※関係代名詞の省略（R68）＋様態の接続詞 `as`（R81・代動詞 `do` の倒置・問2）。\nC2 (Since ours (S\u0027) is (V\u0027) the power (C\u0027) [to choose]), we (S) are (V) free (C) (to choose wisely or stupidly, to choose well or badly, to choose for evil or for good). ※`ours`＝`our power` の独立所有代名詞。\nC3 (Since we (S\u0027) have (V\u0027) this enormous—almost incredible—freedom (O\u0027)), it (仮S) is (V) no wonder (C) 〈that we (S\u0027) (so often) abuse (V\u0027) it (O\u0027)〉 (真S) and 〈that human behaviour (S\u0027), (in comparison to that [of the \u0027lower\u0027 animals]), (so often) seems (V\u0027) to get out of whack (C\u0027)〉 (真S). ※`it is no wonder that ~ and that ...` の `that` 節並列（R66）。\nC4–C5 Many animals (S) may kill (V) (to protect their territory). But only a human (S) could direct (V) mass killing (O) [of his own species] (so as to protect his \u0027interests\u0027 [in a far distant land [he (S\u0027) has never set eyes (O\u0027) upon (O欠け)]]). ※`may ~. But ...` の譲歩逆接（R21）＋クオーテーション `\u0027interests\u0027`（R7）＋目的格関係代名詞の省略（R68・問3）。\nD2 (In order to survive), we (S) cannot not kill (V). ※二重否定 `cannot not kill`＝「殺さないわけにはいかない」。\nD5 A person (S) may become (V) a vegetarian (C) (as an ethical choice) (in order to refrain from even the indirect responsibility [for 〈killing〉]), yet (to survive), he or she (S) must (still) bear (V) the responsibility (O) [for 〈hacking living plants off (at the roots)〉 and 〈roasting the corpses [thereof] (in ovens)〉]. ※`may ~, yet ...` の譲歩逆接（R21）＋動名詞並列（R66・問4）。",
+        "editorMemo":  "- このLessonで導入する新規ルール：読解 R7（`\u0027interests\u0027` のクオーテーションマーク）、読解 R21（`may ~, But / yet ...` の譲歩逆接）、解法 R62（説明問題の解法・比喩噛み砕き）、構文 R81（様態の接続詞 `as`＋代動詞 `do`）\n- 既出として再登場させるルール：読解 R16（`be responsible for`）、構文 R66（動名詞・`that` 節並列）、構文 R68（関係代名詞の省略）、構文 R72（`given ~` 分詞構文）、構文 R75（`It is ~ that` 強調構文）\n- 紙面制作で注意する点：原本画像3ページすべて（本文2P＋語注＋設問1P）を原本ビューアへ格納し、出典著作物への配慮から本文全文の転載を避けつつ、全訳・重要文構造分析・語注を完備した。",
+        "originals":  [
+                          {
+                              "label":  "第3問 原本 1/3（本文前半・下線部(a)(b)）",
+                              "src":  "assets/originals/1999-fukui-q3/p01.jpg"
+                          },
+                          {
+                              "label":  "第3問 原本 2/3（本文後半・下線部(c)(d)・語注）",
+                              "src":  "assets/originals/1999-fukui-q3/p02.jpg"
+                          },
+                          {
+                              "label":  "第3問 原本 3/3（設問 1〜4）",
+                              "src":  "assets/originals/1999-fukui-q3/p03.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T15:32:11.368Z",
+        "updatedAt":  "2026-12-30T15:32:11.368Z"
+    },
+    {
         "id":  "uv-1798644613504",
         "title":  "2007年 お茶の水女子大学 前期 文理共通 第2問｜書くことのプロセスと創造的発見",
         "university":  "お茶の水女子大学",
