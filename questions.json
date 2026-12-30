@@ -1,5 +1,55 @@
 [
     {
+        "id":  "uv-1798644613504",
+        "title":  "2007年 お茶の水女子大学 前期 文理共通 第2問｜書くことのプロセスと創造的発見",
+        "university":  "お茶の水女子大学",
+        "year":  "2007",
+        "category":  "長文読解",
+        "difficulty":  4,
+        "tags":  [
+                     "お茶の水女子大学",
+                     "2007",
+                     "前期",
+                     "文理共通",
+                     "第2問",
+                     "言語学",
+                     "内容説明",
+                     "語句整序",
+                     "空所補充"
+                 ],
+        "rules":  [
+                      "R1",
+                      "R4",
+                      "R30",
+                      "R33",
+                      "R41",
+                      "R62",
+                      "R66",
+                      "R68",
+                      "R69",
+                      "A11",
+                      "G4",
+                      "G16"
+                  ],
+        "problem":  "[2]　次の英文を読み，設問に答えなさい。（本文全文は上部の「原本 (2P)」ビューアをご参照ください）\n\n出典：Adapted from David Crystal, *How Language Works*, 2005\n\n**設問**\n\n- **設問 1**　なぜ下線部(1)のようになるのか，その理由を本文に即して日本語で説明しなさい。\n- **設問 2**　下線部(2)の（　）内の語を並べ替えて，意味の通る正しい英語にしなさい。\n  `(be, for, in, message, order, our, to, understood)`\n- **設問 3**　下の語群から ( A )〜( E ) に入るのに最も適した語を選びなさい。ひとつの語を一度だけ用いること。\n  `after, before, for, from, in, into, of, on, to, while, with`\n- **設問 4**　下線部(3)はどういうことか，日本語で具体的に説明しなさい。\n- **設問 5**　下線部(4)の the main lesson とは，どのようなことを意味しているか，本文に即して日本語で説明しなさい。",
+        "answerList":  "- **設問 1**：書かれた作品（完成した文章）には、修正が行われた順序や、その文章のどの部分を生み出すのにどれだけの時間が費やされたかが残っていないから。\n- **設問 2**：in order for our message to be understood\n- **設問 3**：(A) with　(B) into　(C) while　(D) to　(E) for\n- **設問 4**：書く前から伝えたい完全な意味や考えが頭の中に出来上がっているのではなく、実際に文章を書いてみることを通して、自分が何を考えているのかが明らかになり意味が形成されていくということ。\n- **設問 5**：書くことは話し言葉を紙に書き留めるだけの単なる機械的な作業ではなく、真に創造的な過程であり、発見の行為であるということ。",
+        "explanations":  "#### 問1　［理由説明］\n**答え**：書かれた作品（完成した文章）には、修正が行われた順序や、その文章のどの部分を生み出すのにどれだけの時間が費やされたかが残っていないから。\n**主ルール**：解法 R62｜説明問題の解法\n**根拠**：第1段落第3文 `for it fails to preserve the order in which revisions are made, or the amount of time devoted to producing any part of it.`\n**解き方**：理由説明なので、まず「〜だから。」という答案の「型」を作ります。下線部(1)の直後にコンマ＋等位接続詞 `for`（というのも〜だから）が続いており、ここがそのまま理由の根拠です。主語 `it` が `the written product`（書かれた作品）を指すことを確認し、`fails to preserve`（残していない）の目的語として並列された2要素——①修正が行われた順序（`the order in which revisions are made`）、②そのどの部分を生み出すのに費やされた時間の量（`the amount of time devoted to producing any part of it`）——を漏れなく型に当てはめます。\n**＋αのアドバイス**：G16｜文中の `, for SV` は「というのもSVだから」と直前の内容の理由を補足する等位接続詞の重要用法です。\n\n#### 問2　［語句整序］\n**答え**：in order for our message to be understood\n**主ルール**：解法 R41｜まずは「形」から考える\n**根拠**：第2段落第3文 `At the very least, we need to work out what our readers need to know, (be, for, in, message, order, our, to, understood).`\n**解き方**：空所の手前までで `we need to work out ...` の主節が完成しているため、コンマ後ろの空所は「〜するために」という目的の副詞句になると形から判断します。語群に `in, order, to` があることから `in order to 原形` の骨格を立て、動詞部分は `our message` が「理解される」受動関係なので `to be understood`、さらにその不定詞の意味上の主語を `for our message` として `to` の直前に置きます。全8語をつなぐと `in order for our message to be understood` で確定します。\n**＋αのアドバイス**：A11｜語句整序では、まず動詞の骨格（`to be understood`）と定型表現（`in order for A to ~`）を先に組むと迷わず決まります。\n\n#### 問3　［空所補充（前置詞・接続詞）］\n**答え**：(A) with　(B) into　(C) while　(D) to　(E) for\n**主ルール**：解法 R41｜まずは「形」から考える\n**根拠**：第3段落 `supplement the notion of \"writing\" ( A ) that of \"rewriting.\"` ／ `take ( B ) account the act of revision` ／ `make self-corrections ( C ) composing` ／ 第4段落 `stay close ( D ) the page or keyboard` ／ 第5段落 `allow ( E ) the fact that ~`\n**解き方**：空所前後の動詞・形容詞がとる決まった「形」から1つずつ確定させます。(A)は `supplement A with B`（AをBで補う：R30の `provide` 型）より `with`、(B)は熟語 `take into account ~`（〜を考慮に入れる）より `into`、(C)は直後に分詞 `composing` が続いており `S\u0027 + be` 省略（R33）を伴う接続詞 `while`（執筆している間に）、(D)は `close to ~`（〜の近くに）より `to`、(E)は `allow for ~`（〜を考慮に入れる）より `for` を選びます。\n**＋αのアドバイス**：G16｜`account` の熟語は `take into account`（考慮に入れる）と `account for ~`（説明する・占める）を形ごと区別しておくと即決できます。\n\n#### 問4　［下線部内容説明］\n**答え**：書く前から伝えたい完全な意味や考えが頭の中に出来上がっているのではなく、実際に文章を書いてみることを通して、自分が何を考えているのかが明らかになり意味が形成されていくということ。\n**主ルール**：読解 R1｜消えたbutに気づいて「主張」を発見する\n**根拠**：第5段落 `Full meaning does not always exist prior to writing; often the process operates in reverse.` ／ 直後 `\"I write to find out what I\u0027m thinking about.\"`\n**解き方**：下線部(3)はセミコロン `;` の前にある否定文 `Full meaning does not always exist prior to writing`（完全な意味が書く前から常に存在するわけではない）を受けて、`but` が省略された `not A; {but} B` の対比構造を作っています。すなわち「通常の向き（先に意味・考えがある → 書く）」ではなく、その逆（`in reverse`）であることを押さえ、さらに直後の劇作家の発言「自分が何を考えているのかを知るために書くのだ」や段落冒頭の「書くときに目にするものが考え方に影響する」という具体根拠を補って、具体的に日本語で説明します。\n\n#### 問5　［下線部内容説明］\n**答え**：書くことは話し言葉を紙に書き留めるだけの単なる機械的な作業ではなく、真に創造的な過程であり、発見の行為であるということ。\n**主ルール**：読解 R1｜消えたbutに気づいて「主張」を発見する\n**根拠**：第5段落末尾 `the main lesson ... : it is not a merely mechanical task, a simple matter of putting speech down on paper. It is truly a creative process, an act of discovery.`\n**解き方**：下線部(4)の直後にコロン（`:`）があり、ここで `the main lesson` の中身が直接説明されています。コロン以下は `it is not A. {But} It is B.` という `but` が消えた対比主張の典型構造です。否定側 A の「話し言葉を紙に書き留めるだけの単なる機械的な作業ではない」と同格の言い換えをまとめ、肯定側 B の「真に創造的な過程であり、発見の行為である」を対比させて「〜ということ。」と締めます。\n**＋αのアドバイス**：G4｜コロン（`:`）は直前の抽象語句を「それはすなわち〜」と具体説明する合図なので、直後をそのまま根拠として拾います。",
+        "structureGuide":  "- **3-1. 本文要旨・段落ごとの全訳**\n\n**第1段落（書く過程の観察の難しさ）**\nA1 人が文章を書いているときに何が起きているのかを明らかにするのは極めて難しい。\nA2 誰かが書いたりタイプしたりしている様子を直接観察しても、「表面の下」で何が起きているのかはほとんどわからない。\nA3 そして、書かれた作品を直接観察してもごく限られた情報しか得られない。というのも、そこには修正が行われた順序や、そのいずれの部分を生み出すのに費やされた時間の量が残っていないからである。\n\n**第2段落（計画段階の必要性）**\nB1 すべての執筆には計画段階が含まれており、その間に私たちは考えを整理し、言いたいことの輪郭を準備する。\nB2 ごく短いメッセージでさえ、ほんの一瞬か二瞬の計画を必要とする。\nB3 少なくとも私たちは、自分たちのメッセージが理解されるために、読み手が何を知る必要があるかを見極めなければならない。\nB4 また、自分の言葉が持ち得る影響を予測する必要もある。\n\n**第3段落（書き直しと推敲のプロセス）**\nC1 より複雑なメッセージを書くときには、さらに多くのことが関わってくる。\nC2 とりわけ、私たちは「書くこと」という概念を「書き直すこと」という概念で補わなければならない。\nC3 書くときに何が起きているのかを示すモデルはどれも、メモを取る初期段階からさまざまな草稿を経て最終版に至るまでの、修正という行為を考慮に入れなければならない。\nC4 書き手はみな、執筆している間に誤りを生じさせ、自己修正を行うのである。\n\n**第4段落（執筆中の休止と身体の動き）**\nD1 書き手はまた、ペンやタイプする指の動きを止めて、かなりの回数休止する。\nD2 こうした休止の間には、別の種類の身体活動が起こる。\nD3 目は文章をざっと見渡したり、視線をそらしたりするかもしれない。\nD4 手はページやキーボードの近くにとどまることもあれば（書き手が問題を素早く解決できると見込んでいることを示唆する）、離れることもある（より本格的な熟考の過程が進行していることを示唆する）。\nD5 休止は頭の中での計画が起きていることを反映しており、執筆作業の難しさを探る手がかりとなる。\n\n**第5段落（書くことと思考の逆転・創造的発見）**\nE1 文章作成のモデルはまた、人が書くときに目にするものが考え方に影響を与え得るという事実も考慮に入れなければならない。\nE2 著者たちの言葉は示唆に富んでいる。「書いてみて初めて、しっくりこないことに気づく」「これは自分が言おうとしていることではない」と。\nE3 完全な意味が書く前から常に存在しているわけではなく、しばしばその過程は逆向きに働くのである。\nE4 典型的な言葉がある有名な劇作家によって語られている。「自分が何を考えているのかを知るために私は書くのだ」と。\nE5 こうした発言は、書く過程の研究から学ぶべき主要な教訓を強調している。すなわち、書くことは話し言葉を紙に書き留めるだけの単なる機械的な作業ではない。それは真に創造的な過程であり、発見の行為なのである。\n\n- **3-2. 重要文の構造確認**\n\nA1 It (仮S) is (V) extremely difficult (C) 〈to discover 〈what (S\u0027) goes on (V\u0027) (when people (S\u0027) write (V\u0027))〉〉 (真S).\nA3 And direct observation (S) [of the written product] gives (V) very limited information (O), (for it (S\u0027) fails (V\u0027) 〈to preserve the order (O\u0027) [in which revisions (S\u0027) are made (V\u0027)], or the amount [of time [devoted (to 〈producing any part [of it]〉)]]〉). ※`, for SV` は理由の等位接続詞（G16）。`in which` の後ろは完全文（R41）。\nB3 (At the very least), we (S) need (V) 〈to work out 〈what (O\u0027) our readers (S\u0027) need (V\u0027) 〈to know (O欠け)〉〉〉 (O), (in order for our message to be understood). ※`in order for A to 原形`（設問2）。\nB4 We (S) (also) need (V) 〈to anticipate the effect (O\u0027) [our words (S\u0027) could have (V\u0027) (O欠け)]〉 (O). ※目的格関係代名詞の省略（R68）。\nC2 (In particular), we (S) have to supplement (V) the notion (O) [of \"writing\"] (with that [of \"rewriting\"]). ※`supplement A with B`（R30）・`that`＝`the notion`。\nC3 Any model (S) [of 〈what (S\u0027) happens (V\u0027) (when we (S\u0027) write (V\u0027))〉] must take (V) (into account) the act (O) [of revision]. ※`take into account O`（長いOが後置・G16）。\nC4 All writers (S) introduce (V) errors (O) and make (V) self-corrections (O) (while {they are} composing). ※副詞節内の `S\u0027 + be` 省略（R33）。\nE1 A model (S) [of written composition] must (also) allow for (V) the fact (O) 〈that 〈what (O\u0027) people (S\u0027) see (V\u0027) (O欠け) (when they (S\u0027) write (V\u0027))〉 (S\u0027) may affect (V\u0027) the way (O\u0027) [they (S\u0027) think (V\u0027)]〉. ※同格の `that` 節（R69）の内部に `what` 名詞節主語。\nE3 Full meaning (S) does not always exist (V) (prior to writing); (often) the process (S) operates (V) (in reverse). ※セミコロンで `but` が消えた `not A; {but} B` 構文（R1）＋ `prior to ~`（G10）。\nE5 Such remarks (S) emphasize (V) the main lesson (O) [to be learned (from the study [of the process [of writing]])]: it (S) is (V) not a merely mechanical task, a simple matter [of 〈putting speech down (on paper)〉] (C). It (S) is (V) truly a creative process, an act [of discovery] (C). ※コロン `:`（G4）＋ `not A. {But} B.`（R1）＋同格コンマ（G5）。",
+        "editorMemo":  "- このLessonで導入する新規ルール：読解 R1（消えたbut：`not A; B` および `not A. B.`）、読解 R30（`provide` 型動詞 `supplement A with B`）、解法 R41（形から語句整序・空所補充を確定）、解法 R62（説明問題の解法）\n- 既出として再登場させるルール：読解 R4（`Such remarks` / `During these pauses` のまとめ）、読解 R33（`while {they are} composing` の省略）、構文 R66（`or`・`and` の並列）、構文 R68（関係代名詞の省略）、構文 R69（同格の `that`）\n- 紙面制作で注意する点：原本画像の2枚が後半→前半の順で提供されたため、原本ビューアでは読解順（1/2：前半、2/2：後半と設問1〜5）に並べ替えて登録した。出典著作物への配慮から本文全文の転載は避け、原本画像ビューアと全訳・重要文構造分析を連携させて復習できる構成にした。",
+        "originals":  [
+                          {
+                              "label":  "第2問 原本 1/2（本文前半・下線部(1)(2)・空所(A)〜(E)）",
+                              "src":  "assets/originals/2007-ochanomizu-q2/p01.jpg"
+                          },
+                          {
+                              "label":  "第2問 原本 2/2（本文後半・下線部(3)(4)・設問1〜5）",
+                              "src":  "assets/originals/2007-ochanomizu-q2/p02.jpg"
+                          }
+                      ],
+        "createdAt":  "2026-12-30T15:30:13.500Z",
+        "updatedAt":  "2026-12-30T15:30:13.500Z"
+    },
+    {
         "id":  "uv-1798643915469",
         "title":  "1997年 九州大学 前期 文理共通 第1問｜ポジティブ・イメージ法（positive imagery）の効果と応用",
         "university":  "九州大学",
